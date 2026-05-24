@@ -1,0 +1,10 @@
+DrugName,Quantity,CostPrice,SellPrice,Date
+Aspirin,100,5,10,2023-01-01
+Panadol,200,3,8,2023-01-02
+Amoxicillin,50,10,25,2023-01-03
+Ibuprofen,150,4,12,2023-01-04
+Vitamin C,300,2,6,2023-01-05
+Omeprazole,80,8,20,2023-01-06
+,,,,,
+BadDrug,NOT_A_NUMBER,5,10,2023-01-07
+NegDrug,-5,3,8,2023-01-08

@@ -1,0 +1,40 @@
+import React from 'react';
+import { DataProvider } from './context/DataContext';
+import UploadZone from './components/UploadZone';
+import DataQualityTable from './components/DataQualityTable';
+import Dashboard from './components/Dashboard';
+import { Pill } from 'lucide-react';
+
+function App() {
+  return (
+    <DataProvider>
+      <div className="min-h-screen bg-slate-50 font-sans">
+        <header className="bg-slate-900 text-white shadow-lg">
+          <div className="max-w-6xl mx-auto px-4 py-5 flex items-center gap-3">
+            <div className="p-2 bg-blue-800 rounded-lg">
+              <Pill className="w-6 h-6 text-blue-100" />
+            </div>
+            <div>
+              <h1 className="text-xl font-bold tracking-tight">Noor Pharmacy Sales Analyzer</h1>
+              <p className="text-xs text-slate-400">Client-side analytics • Zero data leaves your browser</p>
+            </div>
+          </div>
+        </header>
+
+        <main className="max-w-6xl mx-auto px-4 py-8">
+          <UploadZone />
+          <DataQualityTable />
+          <Dashboard />
+        </main>
+
+        <footer className="border-t border-slate-200 bg-white mt-12">
+          <div className="max-w-6xl mx-auto px-4 py-6 text-center text-sm text-slate-500">
+            <p>Noor Pharmacy Sales Analyzer — 100% client-side processing. Your data never leaves this device.</p>
+          </div>
+        </footer>
+      </div>
+    </DataProvider>
+  );
+}
+
+export default App;
